@@ -1,0 +1,32 @@
+{
+  "name": "mad-mobile-frontend",
+  "displayName": "MAD",
+  "expo": {
+    "name": "MAD",
+    "slug": "mad-frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/app-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#007AFF"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "13.0"
+          },
+          "android": {
+            "minSdkVersion": 21,
+            "targetSdkVersion": 33,
+            "compileSdkVersion": 33
+          }
+        }
+      ]
+    ]
+  }
+}
